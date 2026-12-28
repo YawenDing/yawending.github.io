@@ -45,7 +45,8 @@ His name was inspired by the line “域外蓝鲸有梦思” (“Beyond distant
 </div>
 
 
-致我们最亲爱的鲸鲸
+
+## 致我们最亲爱的鲸鲸
 
 亲爱的鲸鲸：
 
